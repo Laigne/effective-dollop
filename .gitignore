@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+oj.db
+.pytest_cache/
